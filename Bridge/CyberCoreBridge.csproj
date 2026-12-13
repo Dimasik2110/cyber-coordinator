@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../cyber-coordinator.API/cyber-coordinator.API.csproj" />
+    <ProjectReference Include="$(AgentSource)/Src/CyberCore.Domain/CyberCore.Domain.csproj" />
+  </ItemGroup>
+  <Target Name="CheckSource" BeforeTargets="PrepareForBuild">
+    <Error Condition="!Exists('$(AgentSource)/Src/CyberCore.Domain/CyberCore.Domain.csproj')" Text="Specify -p:AgentSource=/absolute/path/to/cybercore-agent" />
+  </Target>
+</Project>

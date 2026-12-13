@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../cyber-coordinator.API/cyber-coordinator.API.csproj"/>
+  </ItemGroup>
+  <ItemGroup Condition="'$(AgentSource)' == ''">
+    <Compile Include="../Bridge/CollectiveHandler.cs" Link="CollectiveHandler.cs"/>
+  </ItemGroup>
+  <ItemGroup Condition="'$(AgentSource)' != ''">
+    <Compile Remove="ContractShape.cs"/>
+    <ProjectReference Include="../Bridge/CyberCoreBridge.csproj"/>
+  </ItemGroup>
+</Project>

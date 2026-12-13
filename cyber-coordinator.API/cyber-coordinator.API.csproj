@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <Version>0.2.0</Version><RootNamespace>cyber_coordinator.API</RootNamespace>
+  </PropertyGroup>
+</Project>

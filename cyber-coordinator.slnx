@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Checks/Checks.csproj" />
+  <Project Path="cyber-coordinator.API/cyber-coordinator.API.csproj" />
+</Solution>
